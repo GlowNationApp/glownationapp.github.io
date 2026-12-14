@@ -1,0 +1,9 @@
+GlowNation-Website für GitHub Pages
+=====================================
+1. Platzhalter ersetzen: Ordner in VS Code öffnen, Strg+Umschalt+H, nacheinander ersetzen:
+   [Straße Nr.]  [PLZ Ort]  015736002759  [info@glownation.app
+] (zwei Varianten: mit und ohne eckige Klammern!)
+   dem Landesbeauftragten für den Datenschutz und die Informationsfreiheit Baden-Württemberg, Heilbronner Straße 35, 70191 Stuttgart, www.baden-wuerttemberg.datenschutz.de
+2. Alle Dateien (inkl. .nojekyll) in ein GitHub-Repository namens "glownation" hochladen.
+3. Repository → Settings → Pages → Branch "main" / Ordner "/ (root)" → Save.
+4. Nach 1-2 Minuten erreichbar unter https://DEIN-NAME.github.io/glownation/
